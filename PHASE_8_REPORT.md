@@ -1,4 +1,4 @@
-# Phase 8 — Real-World Reference Video Test Report
+# Real-World Reference Video Test Report
 
 All tests below were executed through the real FastAPI application using the actual pretrained YOLO11n (`yolo11n.pt`) + ByteTrack pipeline, custom `LineCrossingCounter`, OpenCV renderer, and FFmpeg H.264 (`libx264`, `yuv420p`, `+faststart`) encoder (no mocks).
 
