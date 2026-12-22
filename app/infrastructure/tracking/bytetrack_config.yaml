@@ -1,0 +1,18 @@
+# Tuned ByteTrack configuration template for Ultralytics (verified on v8.4.251).
+#
+# Built-in Ultralytics defaults:
+#   track_high_thresh: 0.25, track_low_thresh: 0.1, new_track_thresh: 0.25,
+#   track_buffer: 30, match_thresh: 0.8, fuse_score: True
+#
+# Adjustments for reliable people counting:
+# - Raise track_high_thresh & new_track_thresh slightly to cut false ghost IDs.
+# - Keep track_low_thresh at 0.10 so second-stage matching recovers occluded people.
+# - track_buffer is overridden per video at runtime based on the clip's actual FPS.
+
+tracker_type: bytetrack
+track_high_thresh: 0.35
+track_low_thresh: 0.10
+new_track_thresh: 0.40
+track_buffer: 45
+match_thresh: 0.80
+fuse_score: true

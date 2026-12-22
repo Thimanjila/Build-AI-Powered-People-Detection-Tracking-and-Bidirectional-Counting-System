@@ -1,0 +1,36 @@
+# Git & local environments
+.git
+.gitignore
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.DS_Store
+
+# Model weights (downloaded safely at runtime, never bundled/committed)
+*.pt
+models
+
+# Reference footage, runtime artifacts, and temp media
+test_videos
+sample_videos
+reference_videos
+runtime
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Secrets & local config
+.env
+*.env
+*.key
+*.pem
+
+# Tests & docs (not required inside production image)
+tests
+scripts
+PHASE_8_REPORT.md
+README.md
+pyproject.toml

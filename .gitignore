@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Model weights
+*.pt
+models/
+
+# Reference footage & temporary runtime data (NEVER commit!)
+test_videos/
+sample_videos/
+reference_videos/
+runtime/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Environment & credentials
+.env
+*.env
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
